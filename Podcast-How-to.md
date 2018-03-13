@@ -7,7 +7,7 @@ This is documentation associated with recording, editing and publishing a podcas
 
 ## Editing
 
-
+See this post from Six Colors on [Use plug-ins in GarageBand to improve podcast sound}(https://sixcolors.com/post/2015/08/add-podcasting-plug-ins-in-garageband/)
 
 ## Publishing
 
